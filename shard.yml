@@ -1,0 +1,10 @@
+name: ara6024
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Public Services Guide — Guide to where to solve each city service (ARA 6024, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6024:
+    main: src/main.cr
